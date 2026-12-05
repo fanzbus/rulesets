@@ -1,0 +1,10 @@
+# NAME: Digitalocean
+# TYPE: Atomic
+# UPDATED: 2026-12-05 02:12:40 UTC
+# TOTAL: 6
+DOMAIN-SUFFIX,digitalocean-ui.com
+DOMAIN-SUFFIX,digitalocean.com
+DOMAIN-SUFFIX,digitaloceanspaces.com
+DOMAIN-SUFFIX,do.co
+DOMAIN-SUFFIX,nginxconfig.io
+DOMAIN-SUFFIX,ondigitalocean.com

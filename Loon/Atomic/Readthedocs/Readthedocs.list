@@ -1,0 +1,8 @@
+# NAME: Readthedocs
+# TYPE: Atomic
+# UPDATED: 2026-12-05 02:12:40 UTC
+# TOTAL: 4
+DOMAIN-SUFFIX,readthedocs-hosted.com
+DOMAIN-SUFFIX,readthedocs.com
+DOMAIN-SUFFIX,readthedocs.io
+DOMAIN-SUFFIX,readthedocs.org

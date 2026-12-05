@@ -1,0 +1,10 @@
+# NAME: Wbgames
+# TYPE: Atomic
+# UPDATED: 2026-12-05 02:12:40 UTC
+# TOTAL: 6
+HOST,datarouter.apps.netherrealm.com
+HOST,wb-agora-hydra-file-storage-k1.s3.amazonaws.com
+HOST-SUFFIX,warnerbrosgames.com
+HOST-SUFFIX,wbagora.com
+HOST-SUFFIX,wbgames.com
+HOST-SUFFIX,wbinsights.com

@@ -1,0 +1,8 @@
+# NAME: Onekey
+# TYPE: Atomic
+# UPDATED: 2026-12-05 02:12:40 UTC
+# TOTAL: 4
+DOMAIN,onekey.zendesk.com
+DOMAIN-SUFFIX,onekey-asset.com
+DOMAIN-SUFFIX,onekey.so
+DOMAIN-SUFFIX,onekeycn.com

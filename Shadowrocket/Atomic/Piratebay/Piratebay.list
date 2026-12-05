@@ -1,0 +1,8 @@
+# NAME: Piratebay
+# TYPE: Atomic
+# UPDATED: 2026-12-05 02:12:40 UTC
+# TOTAL: 4
+DOMAIN-SUFFIX,apibay.org
+DOMAIN-SUFFIX,pirates-forum.org
+DOMAIN-SUFFIX,thepiratebay.org
+DOMAIN-SUFFIX,torrindex.net

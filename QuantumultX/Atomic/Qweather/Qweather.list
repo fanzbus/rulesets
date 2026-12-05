@@ -1,0 +1,9 @@
+# NAME: Qweather
+# TYPE: Atomic
+# UPDATED: 2026-12-05 02:12:40 UTC
+# TOTAL: 5
+HOST-SUFFIX,hecdn.net
+HOST-SUFFIX,heweather.net
+HOST-SUFFIX,qweather.com
+HOST-SUFFIX,qweather.net
+HOST-SUFFIX,qweatherapi.com

@@ -1,0 +1,7 @@
+# NAME: Pugpig
+# TYPE: Atomic
+# UPDATED: 2026-12-05 02:12:40 UTC
+# TOTAL: 3
+HOST-SUFFIX,pugpig-dev.com
+HOST-SUFFIX,pugpig-stage.com
+HOST-SUFFIX,pugpig.com

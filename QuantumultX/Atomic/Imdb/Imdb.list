@@ -1,0 +1,9 @@
+# NAME: Imdb
+# TYPE: Atomic
+# UPDATED: 2026-12-05 02:12:40 UTC
+# TOTAL: 5
+HOST-SUFFIX,boxofficemojo.com
+HOST-SUFFIX,imdb
+HOST-SUFFIX,imdb.com
+HOST-SUFFIX,imdb.to
+HOST-SUFFIX,media-imdb.com

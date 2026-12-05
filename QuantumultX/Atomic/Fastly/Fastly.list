@@ -1,0 +1,13 @@
+# NAME: Fastly
+# TYPE: Atomic
+# UPDATED: 2026-12-05 02:12:40 UTC
+# TOTAL: 9
+HOST-SUFFIX,fastly-edge.com
+HOST-SUFFIX,fastly-insights.com
+HOST-SUFFIX,fastly-terrarium.com
+HOST-SUFFIX,fastly.com
+HOST-SUFFIX,fastly.io
+HOST-SUFFIX,fastly.net
+HOST-SUFFIX,fastlydns.net
+HOST-SUFFIX,fastlylabs.com
+HOST-SUFFIX,fastlylb.net

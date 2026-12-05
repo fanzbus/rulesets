@@ -1,0 +1,9 @@
+# NAME: Panasonic
+# TYPE: Atomic
+# UPDATED: 2026-12-05 02:12:40 UTC
+# TOTAL: 5
+HOST-SUFFIX,panasonic
+HOST-SUFFIX,panasonic.cn
+HOST-SUFFIX,panasonic.com
+HOST-SUFFIX,panasonic.jp
+HOST-SUFFIX,technics.com

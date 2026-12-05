@@ -1,0 +1,8 @@
+# NAME: Ethereum
+# TYPE: Atomic
+# UPDATED: 2026-12-05 02:12:40 UTC
+# TOTAL: 4
+HOST-SUFFIX,devcon.org
+HOST-SUFFIX,ethereum.foundation
+HOST-SUFFIX,ethereum.org
+HOST-SUFFIX,etherscan.io

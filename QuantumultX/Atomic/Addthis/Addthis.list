@@ -1,0 +1,7 @@
+# NAME: Addthis
+# TYPE: Atomic
+# UPDATED: 2026-12-05 02:12:40 UTC
+# TOTAL: 3
+HOST-SUFFIX,addthis.com
+HOST-SUFFIX,addthiscdn.com
+HOST-SUFFIX,addthisedge.com

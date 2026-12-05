@@ -1,0 +1,8 @@
+# NAME: Opensourceinsights
+# TYPE: Atomic
+# UPDATED: 2026-12-05 02:12:40 UTC
+# TOTAL: 4
+HOST-SUFFIX,deps.dev
+HOST-SUFFIX,deps.info
+HOST-SUFFIX,opensourceinsight.dev
+HOST-SUFFIX,opensourceinsights.dev

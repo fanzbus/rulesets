@@ -1,0 +1,7 @@
+# NAME: Lastpass
+# TYPE: Atomic
+# UPDATED: 2026-12-05 02:12:40 UTC
+# TOTAL: 3
+HOST-SUFFIX,lastpass.com
+HOST-SUFFIX,lastpass.eu
+HOST-SUFFIX,lputil.com

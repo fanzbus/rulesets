@@ -1,0 +1,8 @@
+# NAME: Rutube
+# TYPE: Atomic
+# UPDATED: 2026-12-05 02:12:40 UTC
+# TOTAL: 4
+HOST-SUFFIX,rtbcdn.ru
+HOST-SUFFIX,rutube.ru
+HOST-SUFFIX,rutube.sport
+HOST-SUFFIX,rutubelist.ru
